@@ -88,6 +88,7 @@ footer { border-top: 1px solid var(--line); background: var(--surface); }
 .more-row h4 { margin: 0; font-size: 18px; font-weight: 600; }
 .more-row p { margin: 6px 0 0; max-width: 68ch; font-size: 16px; line-height: 1.6; color: var(--muted); }
 .more-row a.inline { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; color: var(--accent); }
+.links { display: flex; flex-wrap: wrap; column-gap: 24px; }
 @media (prefers-reduced-motion: reduce) { .chev, .proj::details-content { transition: none; } }
 @media (max-width: 720px) {
   .proj summary { grid-template-columns: minmax(0, 1fr) 44px; gap: 8px 16px; }

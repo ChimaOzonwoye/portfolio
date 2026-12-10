@@ -33,6 +33,11 @@ Architected an AI orchestration system with file-based external memory and multi
 
 Identified a gap in security tools for small organizations, which face common threats like phishing without the budget or expertise enterprise tools require; defined requirements for an accessible, privacy-first security platform. Built a browser-based prototype with client-side OCR, real-time threat feed aggregation, and a Visual Threat Score, validating that email threat analysis can run fully client-side.
 
+### Another Calculator
+[View full project log](https://github.com/ChimaOzonwoye/another-calculator) | [Try Another Calculator](https://chimaozonwoye.github.io/another-calculator/)
+
+A phone app for paying cash in an unfamiliar currency: it shows your change in the actual notes and coins, suggests what to pay with from the cash you have, and converts the price to your home currency.
+
 ### Curriculum Heroes
 [View Design Spec](Ozonwoye_CurriculumHeroes_ProductDesignReport.pdf)
 
